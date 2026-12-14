@@ -36,10 +36,9 @@ Klima santrallerinin (AHU) yaz ve kış tasarım şartlarına göre psikrometrik
 
 
 ## Lisans ve Güvenlik Sistemi
-**MTP2.1 yazılımın lisanslı kullanımını ve yetkisiz kullanımın önlenmesini amaçlayan bir lisanslama altyapısına sahiptir.
+* MTP2.1 yazılımın lisanslı kullanımını ve yetkisiz kullanımın önlenmesini amaçlayan bir lisanslama altyapısına sahiptir.
 
-##Lisans sisteminin temel özellikleri:
-
+**Lisans sisteminin temel özellikleri:**
 *Donanım Bazlı Lisans: Lisans, bilgisayarın donanım kimliği (Hardware ID) ile ilişkilendirilir.
 *RSA Dijital İmza: Lisans dosyalarının doğrulanmasında RSA tabanlı dijital imza mekanizması kullanılır.
 *Yetkisiz Kullanım Koruması: Geçersiz veya uygun olmayan lisansların kullanımını engellemeye yönelik kontroller bulunur.
