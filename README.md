@@ -34,6 +34,22 @@ Klima santrallerinin (AHU) yaz ve kış tasarım şartlarına göre psikrometrik
 
 ---
 
+
+## Lisans ve Güvenlik Sistemi
+MTP, yazılımın lisanslı kullanımını ve yetkisiz kullanımın önlenmesini amaçlayan bir lisanslama altyapısına sahiptir.
+
+Lisans sisteminin temel özellikleri:
+
+Donanım Bazlı Lisans: Lisans, bilgisayarın donanım kimliği (Hardware ID) ile ilişkilendirilir.
+RSA Dijital İmza: Lisans dosyalarının doğrulanmasında RSA tabanlı dijital imza mekanizması kullanılır.
+Yetkisiz Kullanım Koruması: Geçersiz veya uygun olmayan lisansların kullanımını engellemeye yönelik kontroller bulunur.
+15 Günlük Deneme Sürümü: Program, deneme süresi boyunca kullanılabilir.
+Aktivasyon Sistemi: Tam sürüm kullanımı için lisans aktivasyonu gereklidir.
+Deneme Sürümü
+MTP, kullanıcıların programı değerlendirebilmesi amacıyla 15 günlük deneme sürümü sunar.
+
+Deneme süresinin tamamlanmasının ardından tam sürüm kullanımı için lisans aktivasyonu gereklidir.
+
 ## 📸 Ekran Görüntüleri
 
 <img width="1076" height="625" alt="Resim1" src="https://github.com/user-attachments/assets/bd8628ad-3389-426d-817d-537231b904d2" />
