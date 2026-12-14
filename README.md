@@ -65,6 +65,10 @@ Program hakkında bilgi almak, lisans talebinde bulunmak, teknik destek veya gel
 <img width="1076" height="625" alt="Resim2" src="https://github.com/user-attachments/assets/1c592fd6-31d6-4577-b097-122a947735fd" />
 <img width="952" height="652" alt="Resim3" src="https://github.com/user-attachments/assets/24680c06-a12b-4ad9-95f6-5275e6043a6b" />
 
+---
 
+## Santral Hesaplama – Mekanik Tesisat Hesaplarında Dijital Çözümler
 
+**Mekanik tesisat mühendisliği hesaplamalarını daha pratik ve erişilebilir hale getirmek amacıyla geliştirilmiştir.**
 
+© 2026 Mekanik Tesisat Hesapları. Tüm hakları saklıdır.
