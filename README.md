@@ -46,6 +46,19 @@ Santral Hesaplama, yazılımın lisanslı kullanımını ve yetkisiz kullanımı
 * **Aktivasyon Sistemi:** Tam sürüm kullanımı için lisans aktivasyonu gereklidir.
 * Deneme süresinin tamamlanmasının ardından tam sürüm kullanımı için lisans aktivasyonu gereklidir.
 
+---
+
+## İletişim ve Destek
+
+Program hakkında bilgi almak, lisans talebinde bulunmak, teknik destek veya geliştirme önerilerinizi iletmek için:
+
+- **Web sitesi:** https://mekaniktesisat.store/
+- **E-posta:** huseyin.keskin@outlook.com
+- **YouTube:** https://www.youtube.com/@MekanikTesisatHesapları
+- **WhatsApp:** [Mekanik Tesisat Mühendislik Kanalı](https://wa.me/905424150746?text=Mekanik%20Tesisat%20M%C3%BChendislik%20Kanal%C4%B1)
+
+---
+
 ## 📸 Ekran Görüntüleri
 
 <img width="1076" height="625" alt="Resim1" src="https://github.com/user-attachments/assets/bd8628ad-3389-426d-817d-537231b904d2" />
