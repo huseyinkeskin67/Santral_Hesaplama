@@ -1,7 +1,45 @@
-# Santral_Hesaplama
-💡 Yazılım Neler Yapıyor?
-• Psikrometrik Diyagram Entegrasyonu: Hava şartlandırma süreçlerini (ısıtma, soğutma, nemlendirme, nem alma ve karışım havası) görsel olarak takip etme imkânı.
-• Kapsamlı Termodinamik Hesaplamalar: Yaş termometre, çiy noktası, entalpi (h), özgül nem (w) ve bağıl nem (RH) değerlerinin hassas analizi.
-• Isı Geri Kazanım (HRV / IGK) Modülü: Enerji verimliliği analizleri için ısı geri kazanım ünitesinin sisteme sağladığı enerji kazancını (kW) anlık hesaplama ve simüle etme.
-• Üfleme Havası Analizi: Hedeflenen iç ortam konfor şartlarına göre üfleme sıcaklığı, nem oranı ve kritik sınır uyarılarının otomatik takibi.
-Karmaşık mühendislik hesaplarını sade ve kullanıcı dostu bir arayüzle birleştirerek proje geliştirme süreçlerinde hem zamandan tasarruf etmeyi hem de hata payını en aza indirmeyi hedefledim.
+# 🌬️ Klima Santrali (AHU) Psikrometrik Hesaplama Programı
+
+Klima santrallerinin (AHU) yaz ve kış tasarım şartlarına göre psikrometrik analizini yapan, ısı geri kazanım (HRV) hesaplayan, canlı psikrometrik diyagram çizen ve **Excel / PDF** mühendislik raporu oluşturan Windows masaüstü uygulamasıdır.
+
+---
+
+## 📥 İndirme ve Çalıştırma (Kurulum Gerektirmez)
+
+1. Sağ taraftaki **[Releases](../../releases)** bölümünden en güncel `.zip` paketini indirin.
+2. İndirdiğiniz `.zip` dosyasını bilgisayarınızda bir klasöre çıkartın.
+3. Klasörün içindeki **`Santral Hesaplama.exe`** dosyasına çift tıklayarak programı doğrudan çalıştırın.
+
+> **⚠️ Önemli Not:** Programın santral şemalarını gösterebilmesi için **`Santral_normal.jpg`** ve **`Santral_hrv.jpg`** dosyalarının `.exe` dosyası ile **aynı klasörde** bulunması gerekir.
+
+---
+
+## ✨ Neler Yapabilir?
+
+* **81 İl İklim Veritabanı:** Şehir seçildiğinde rakım, yaz kuru/yaş termometre ve kış dış ortam sıcaklıklarını otomatik yükler (tüm değerler istenildiğinde elle değiştirilebilir).
+* **Dinamik Santral Akış Şeması:** Yaz/Kış moduna ve **Isı Geri Kazanım (HRV)** seçimine göre santral şemasını ve hücre yüklerini günceller.
+* **Detaylı Psikrometrik Hesaplama:** Dış hava, karışım noktası, üfleme havası (**Tüf**, **Tüfçiy**, **Tüf%95**) ve mahal noktaları için entalpi (`kJ/kg`), özgül nem (`kg/kg`), özgül hacim (`m³/kg`), yaş termometre ve çiy noktası değerlerini hesaplar.
+* **Batarya ve Nem Yükleri:** Soğutma bataryası (`kW`), ısıtma bataryası (`kW`), HRV enerji kazancı (`kW`) ve nemlendirme/yoğuşma miktarını (`kg/h`) belirler.
+* **Canlı Psikrometrik Diyagram:** Seçili rakıma göre çizilen ASHRAE psikrometrik diyagramı üzerinde santral proses çevrimini gösterir.
+* **Tek Tıkla Raporlama:**
+  * **EXCEL AKTAR:** Hesap tablosunu `.csv` formatında Excel'e aktarır.
+  * **PDF RAPOR:** 1. sayfada santral şeması ve hesap tablosunu, 2. sayfada psikrometrik diyagramı içeren 2 sayfalık yatay A4 PDF raporu oluşturur.
+
+---
+
+## 💻 Sistem Gereksinimleri
+
+* **İşletim Sistemi:** Windows 10 veya Windows 11 (64-bit)
+* **Gereksinim:** .NET 8.0 Desktop Runtime *(Self-contained / Tek dosya olarak yayınlanan sürümde ek kurulum gerekmez)*
+
+---
+
+## 📸 Ekran Görüntüleri
+
+<img width="1076" height="625" alt="Resim1" src="https://github.com/user-attachments/assets/bd8628ad-3389-426d-817d-537231b904d2" />
+<img width="1076" height="625" alt="Resim2" src="https://github.com/user-attachments/assets/1c592fd6-31d6-4577-b097-122a947735fd" />
+<img width="952" height="652" alt="Resim3" src="https://github.com/user-attachments/assets/24680c06-a12b-4ad9-95f6-5275e6043a6b" />
+
+
+
+
